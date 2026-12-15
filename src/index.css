@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #B0C7F1;
+  --color-light-on-primary: #142847;
+  --color-light-primary-container: #D5E3FF;
+  --color-light-on-primary-container: #142847;
+  --color-light-secondary: #FFB59F;
+  --color-light-on-secondary: #581D0B;
+  --color-light-secondary-container: #75331F;
+  --color-light-on-secondary-container: #FFDBD1;
+  --color-light-error: #FFB4AB;
+  --color-light-on-error: #690005;
+  --color-light-surface: #121316;
+  --color-light-surface-container-lowest: #191B20;
+  --color-light-surface-container-low: #16181D;
+  --color-light-surface-container: #1F2127;
+  --color-light-surface-container-high: #292B32;
+  --color-light-on-surface: #E6E5EA;
+  --color-light-on-surface-variant: #B8BCC6;
+  --color-light-outline: #8E9099;
+  --color-light-outline-variant: #32353E;
+
+  --font-display: "Newsreader", Georgia, serif;
+  --font-headline: "Newsreader", Georgia, serif;
+  --font-title: "Manrope", system-ui, sans-serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-label: "Manrope", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-section-lg: 96px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    letter-spacing: 0.005em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
